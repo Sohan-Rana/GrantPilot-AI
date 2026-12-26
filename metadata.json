@@ -1,0 +1,6 @@
+{
+  "name": "GrantPilot AI",
+  "description": "From Opportunity to Submission, Intelligently. Turn grant, RFP, or tender documents into evidence-checked, submission-ready proposals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
